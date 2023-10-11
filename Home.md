@@ -1,4 +1,4 @@
-### Wiki de la Aplicación **Vinilos** 📀 elaborada por The Software Design Company (TSDC) 
+### Wiki de la Aplicación Vinilos 📀 elaborada por The Software Design Company (TSDC) 
 
 Los integrantes del grupo son:
 
