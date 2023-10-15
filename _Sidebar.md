@@ -3,7 +3,7 @@
   * [Contrato y Acuerdos del Equipo](Contrato-y-Acuerdos-del-Equipo)
   * [Historias de Usuario](Historias-de-Usuario)
   * [Product Backlog](Product-Backlog)
-  * [Diseño de UX/UI](Diseño-de-UX/UI)
+  * [Diseño de UX/UI](Diseño-de-UX-UI)
 ### Sprint 1
 * [Semana 3-4](Semana-3-4)
   * [Estrategia de pruebas](Estrategia-de-pruebas)
