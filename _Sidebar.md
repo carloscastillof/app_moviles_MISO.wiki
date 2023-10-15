@@ -1,8 +1,26 @@
 ### Inception
-* [Semana 1](Semana-1)
+* [Semana 1-2](Semana-1-2)
   * [Contrato y Acuerdos del Equipo](Contrato-y-Acuerdos-del-Equipo)
   * [Historias de Usuario](Historias-de-Usuario)
   * [Product Backlog](Product-Backlog)
   * [Listado de Tareas](Listado-de-Tareas)
   * [Diseño de UX/UI](Diseño-de-UX/UI)
-* [Semana 2](Semana-2)
+### Sprint 1
+* [Semana 3-4](Semana-3-4)
+  * [Estrategia de pruebas](Estrategia-de-pruebas)
+  * [Artefactos de pruebas](Artefactos-de-pruebas)
+  * [Archivo APK](Archivo-APK)
+  * [Documentos de diseño/arquitectura](documentos-de-diseño/arquitectura)
+### Sprint 2
+* [Semana 5-6](Semana-5-6)
+  * [Estrategia de pruebas](Estrategia-de-pruebas)
+  * [Artefactos de pruebas](Artefactos-de-pruebas)
+  * [Archivo APK](Archivo-APK)
+  * [Documentos de diseño/arquitectura](documentos-de-diseño/arquitectura)
+### Sprint 3
+* [Semana 7-8](Semana-7-8)
+  * [Estrategia de pruebas](Estrategia-de-pruebas)
+  * [Artefactos de pruebas](Artefactos-de-pruebas)
+  * [Archivo APK](Archivo-APK)
+  * [Documentos de diseño/arquitectura](documentos-de-diseño/arquitectura)
+
