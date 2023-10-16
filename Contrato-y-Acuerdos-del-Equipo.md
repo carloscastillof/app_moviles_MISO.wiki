@@ -7,6 +7,9 @@ Jesús Henríquez | Ja.henriquez@uniandes.edu.co
 Carlos Castillo | c.castillof@uniandes.edu.co
 Santiago Begambre | s.begambre@uniandes.edu.co
 
+### Contrato:
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_henriquez_uniandes_edu_co/EVuP8Ekjb2NFspYst6UIyKkBFSkORLukiuhtEjgHiN4mpQ?e=v7JSjg) se puede visualizar el contrato.
+
 ### Compromisos: 
 
 **Comunicación Asertiva:** Mantener un buen esquema de comunicación en el equipo. Contar los impedimentos a tiempo para poder tomar decisiones entre todos. 
