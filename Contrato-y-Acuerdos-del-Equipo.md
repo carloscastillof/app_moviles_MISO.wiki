@@ -38,3 +38,5 @@ Todos llegamos en lo posible con el contenido revisado.
 
 ### Video de realización de acuerdos:
 Para ver el video de click en el siguiente [enlace](https://uniandes-my.sharepoint.com/personal/ja_henriquez_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fja%5Fhenriquez%5Funiandes%5Fedu%5Fco%2FDocuments%2F5%20Bimestre%2FIngenier%C3%ADa%20de%20Software%20para%20aplicaciones%20moviles%2FAcuerdos%20de%20equipo%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1) 
+
+_Es importante mencionar que para acceder al video es necesario iniciar sesión con la cuenta uniandes._
