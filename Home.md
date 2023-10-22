@@ -1,4 +1,4 @@
-### Wiki de la Aplicación Vinilos 📀 elaborada por The Software Design Company (TSDC) 
+### Wiki del Grupo No. 13 - 🎛️ Proyecto Convertidor de Audio 
 
 Los integrantes del grupo son:
 
