@@ -4,6 +4,7 @@
   * [Historias de Usuario](Historias-de-Usuario)
   * [Product Backlog](Product-Backlog)
   * [Diseño de UX/UI](Diseño-de-UX-UI)
+#### [Retrospectiva Inception](Retrospectiva-Inception)
 ### Sprint 1
 #### Semana 3-4
   * [Estrategia de pruebas](Estrategia-de-pruebas)
