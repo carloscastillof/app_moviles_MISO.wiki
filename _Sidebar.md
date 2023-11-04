@@ -10,6 +10,7 @@
   * [Estrategia de pruebas](Estrategia-de-pruebas)
   * [Artefactos de pruebas](Artefactos-de-pruebas)
   * [Archivo APK](Archivo-APK)
+  * [Backend Vinilos](https://github.com/jesushenriquez/BackVynils)
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
 ### Sprint 2
 #### Semana 5-6
