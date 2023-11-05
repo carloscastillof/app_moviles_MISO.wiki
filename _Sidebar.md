@@ -8,7 +8,7 @@
 ### Sprint 1
 #### Semana 3-4
   * [Estrategia de pruebas](Estrategia-de-pruebas)
-  * [Artefactos de pruebas](Artefactos-de-pruebas)
+  * [Inventario de pruebas](Inventario-de-pruebas)
   * [Archivo APK](Archivo-APK)
   * [Backend Vinilos](https://github.com/jesushenriquez/BackVynils)
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
