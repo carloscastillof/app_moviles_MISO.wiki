@@ -8,22 +8,14 @@
 ### Sprint 1
 #### Semana 3-4
   * [Estrategia de pruebas](Estrategia-de-pruebas)
-  * [Inventario de pruebas](Inventario-de-pruebas)
+  * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_henriquez_uniandes_edu_co/EZkjifgSpM1ItYI1WQZS2GMBO-WTzimBjSGeC-JTqRulMA?e=4Ioric)
   * [Archivo APK](Archivo-APK)
   * [Backend Vinilos](https://github.com/jesushenriquez/BackVynils)
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
 ### Sprint 2
 #### Semana 5-6
-  * [Estrategia de pruebas](Estrategia-de-pruebas)
-  * [Inventario de pruebas](Inventario-de-pruebas)
-  * [Archivo APK](Archivo-APK)
-  * [Documentos de diseño/arquitectura](documentos-de-diseño/arquitectura)
 ### Sprint 3
 #### Semana 7-8
-  * [Estrategia de pruebas](Estrategia-de-pruebas)
-  * [Artefactos de pruebas](Artefactos-de-pruebas)
-  * [Archivo APK](Archivo-APK)
-  * [Documentos de diseño/arquitectura](documentos-de-diseño/arquitectura)
 ### [Reuniones de Equipo](Reuniones-de-Equipo)
 
 
