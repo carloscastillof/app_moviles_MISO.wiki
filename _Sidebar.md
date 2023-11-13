@@ -12,6 +12,7 @@
   * [Archivo APK](https://github.com/carloscastillof/app_moviles_MISO#archivo-apk)
   * [Backend Vinilos](https://github.com/jesushenriquez/BackVynils)
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
+#### [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNPqf8kM=/?share_link_id=204891494208)
 ### Sprint 2
 #### Semana 5-6
 ### Sprint 3
