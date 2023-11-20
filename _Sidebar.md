@@ -19,7 +19,7 @@
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
   * [Estrategia de pruebas Sprint 2](https://github.com/carloscastillof/app_moviles_MISO/files/13405296/Estrategia.de.Pruebas.Sprint.2.pdf)
   * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_henriquez_uniandes_edu_co/EZkjifgSpM1ItYI1WQZS2GMBO-WTzimBjSGeC-JTqRulMA?e=4Ioric)
-  * [Archivo APK Sprint 2]()
+  * [Archivo APK Sprint 2](https://github.com/carloscastillof/app_moviles_MISO#archivo-apk)
   * [Microoptimizaciones, manejo de memoria y buenas prácticas para evitar ANRs](Microoptimizaciones-Aplicadas)
   * [Perfilamiento de las HU](Perfilamiento-de-las-HU)
 ### Sprint 3
