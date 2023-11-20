@@ -13,6 +13,7 @@
   * [Backend Vinilos](https://github.com/jesushenriquez/BackVynils)
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
 #### [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNPqf8kM=/?share_link_id=204891494208)
+#### [BurDown Chart Sprint 1](BurDown-Chart-Sprint-1)
 ### Sprint 2
 #### Semana 5-6
   * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
