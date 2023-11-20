@@ -16,7 +16,7 @@
 #### [BurDown Chart Sprint 1](BurDown-Chart-Sprint-1)
 ### Sprint 2
 #### Semana 5-6
-  * [Documentos de diseño/arquitectura](Documentos-de-diseño-y-arquitectura)
+  * [Documentos de diseño/arquitectura Sprint 2](Documentos-de-diseño-y-arquitectura-Sprint-2)
   * [Estrategia de pruebas Sprint 2](https://github.com/carloscastillof/app_moviles_MISO/files/13405296/Estrategia.de.Pruebas.Sprint.2.pdf)
   * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_henriquez_uniandes_edu_co/EZkjifgSpM1ItYI1WQZS2GMBO-WTzimBjSGeC-JTqRulMA?e=4Ioric)
   * [Archivo APK Sprint 2](https://github.com/carloscastillof/app_moviles_MISO#archivo-apk)
