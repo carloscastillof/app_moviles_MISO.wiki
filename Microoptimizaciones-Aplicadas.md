@@ -2,4 +2,4 @@
 | Microptimización | Descripción     | Commit |
 |------------------------|-----------------|-------------|
 | 1 | Eliminación de lateinit innecesarios| [Commit](https://github.com/carloscastillof/app_moviles_MISO/commit/94c3d28077fe30681ff666e91f5041a5587a9a05) |
-| 2 | Eliminación de paramtro "view" innecesarios| [Commit](https://github.com/carloscastillof/app_moviles_MISO/commit/b8c0dc0cb1ef305bc44acec47b88a16f2185c6f7) |
+| 2 | Eliminación de parámetro "view" innecesarios| [Commit](https://github.com/carloscastillof/app_moviles_MISO/commit/b8c0dc0cb1ef305bc44acec47b88a16f2185c6f7) |
