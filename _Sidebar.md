@@ -15,6 +15,12 @@
 #### [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNPqf8kM=/?share_link_id=204891494208)
 ### Sprint 2
 #### Semana 5-6
+  * [Documentos de diseño/arquitectura Sprint 2](Documentos-de-diseño-y-arquitectura-Sprint-2)
+  * [Estrategia de pruebas Sprint 2]()
+  * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_henriquez_uniandes_edu_co/EZkjifgSpM1ItYI1WQZS2GMBO-WTzimBjSGeC-JTqRulMA?e=4Ioric)
+  * [Archivo APK Sprint 2]( )
+  * [Microoptimizaciones Aplicadas](Microoptimizaciones-Aplicadas)
+  * [Perfilamiento de las HU](Perfilamiento-de-las-HU)
 ### Sprint 3
 #### Semana 7-8
 ### [Reuniones de Equipo](Reuniones-de-Equipo)
