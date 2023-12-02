@@ -27,10 +27,13 @@
 ### Sprint 3
 #### Semana 7-8
   * [Documentos de diseño/arquitectura Sprint 3](Documentos-de-diseño-y-arquitectura-Sprint-3)
-  * [Estrategia de pruebas Sprint 3]()
+  * [Estrategia de pruebas Sprint 3](https://github.com/carloscastillof/app_moviles_MISO/files/13533218/Estrategia.de.Pruebas.Sprint.3.pdf)
   * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_henriquez_uniandes_edu_co/EZkjifgSpM1ItYI1WQZS2GMBO-WTzimBjSGeC-JTqRulMA?e=4Ioric)
   * [Archivo APK Sprint 3](https://github.com/carloscastillof/app_moviles_MISO#archivo-apk)
   * [Microoptimizaciones, manejo de memoria y buenas prácticas para evitar ANRs Sprint 3](Microoptimizaciones-Aplicadas-Sprint-3)
   * [Perfilamiento de las HU Sprint 3](Perfilamiento-de-las-HU-Sprint-3)
   * [Accesibilidad de la Aplicación](Accesibilidad-de-la-Aplicación)
 ### [Reuniones de Equipo](Reuniones-de-Equipo)
+
+
+
