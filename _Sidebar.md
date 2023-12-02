@@ -22,7 +22,7 @@
   * [Archivo APK Sprint 2](https://github.com/carloscastillof/app_moviles_MISO#archivo-apk)
   * [Microoptimizaciones, manejo de memoria y buenas prácticas para evitar ANRs](Microoptimizaciones-Aplicadas)
   * [Perfilamiento de las HU](Perfilamiento-de-las-HU)
-#### [Retrospectiva Sprint 2]()
+#### [Retrospectiva Sprint 2](https://miro.com/app/board/uXjVNIYzK3w=/?share_link_id=247045481473)
 #### [BurDown Chart Sprint 2](BurDown-Chart-Sprint-2)
 ### Sprint 3
 #### Semana 7-8
