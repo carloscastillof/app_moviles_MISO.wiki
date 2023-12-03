@@ -1,8 +1,8 @@
 ### Perfilamiento de las HU Sprint 3 🔚
 | HU Perfilamiento | Nombre | Descripción | Consumo de Memoria | Consumo CPU | Energy | Dispositivo | Video |
 |------------------------|--------------|-----------------|-------------|-------------|-------------|-------------|-------------|
-| [HU008](HU008)  | Asociar tracks con un álbum |  |  |  |  | Xiaomi Redmi Note 9S |  |
-| [HU009](HU009)  | Comentar un álbum |  | | | | Pixel 7 Pro | |
+| [HU008](HU008)  | Asociar tracks con un álbum |  | [Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/ja_henriquez_uniandes_edu_co/ER9YyVu6_idCswuF1UArBSsBLrxOfE9sjkaJ0HzIUWJETA?e=tB5GFr) | [Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/ja_henriquez_uniandes_edu_co/EbAoCbDXBENHtcToNYz97PUBmAhubfk6z5WGhES1_MGC-g?e=piTM2J) | [Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/ja_henriquez_uniandes_edu_co/EdT6QqQ_GbtCl6EsmR1brbEB1aqa1JfFj4LvONyENEzxkA?e=KEFaZy) | Xiaomi Redmi Note 9S | [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_henriquez_uniandes_edu_co/EcIDzo5MciVBmDe7-d1Hh6QBuq8RXH7yVF4fn0GMBi4oTA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=fBQiYq) |
+| [HU009](HU009)  | Comentar un álbum |  | [Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/ja_henriquez_uniandes_edu_co/EcZeE7AfkEJCgPZluI1KCt4BgBvUOOOVJkLSs31-cV3Ljg?e=KnicIH)| [Imagen](https://uniandes-my.sharepoint.com/:i:/g/personal/ja_henriquez_uniandes_edu_co/EcM25jBrg9dKiDt8DZ56NxoBQTYnT6luU0RIZuAfkpERdg?e=MJdqiq)| [Imagen]()| Xiaomi Redmi Note 9S | [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_henriquez_uniandes_edu_co/ESWthVhHpn9PpYyBXz_FzGoBspbEkseATqEzq7LmcMvlRQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=cmgPNo)|
 | [HU015](HU015)  | Agregar un álbum a un artista |  |  | |  | Pixel 7Pro | | 
 
 ### Consideraciones
